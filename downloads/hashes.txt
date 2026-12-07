@@ -8,43 +8,43 @@ Hash: SHA256
 #
 #
 ## CLI
-58d39c1e241bde624a01d9d2402784314a769bf47f555708aa52ae52fbcfc7f8  monero-android-armv7-v0.18.5.4.tar.bz2
-b1ba5efaf8d078fce26ae66a45252e4eb67a7de3068ea093c5ba6c8f7e7cb59c  monero-android-armv8-v0.18.5.4.tar.bz2
-0bf207083558c2b567b170ae78103c78a23a8ae628367579b7133b957f7cf54a  monero-freebsd-x64-v0.18.5.4.tar.bz2
-124883ebd8b3e19fb9000bc051dd9a28958a1a383455af78b539362b0d59094f  monero-linux-armv7-v0.18.5.4.tar.bz2
-d20d71e6522b41eb8e549c3425f7f4622c9c9a448fc7147525393fd0a6b59703  monero-linux-armv8-v0.18.5.4.tar.bz2
-4f064d6cecfbee03f9d468f616147e7fac1c48df3613d877105e321ac0b71a76  monero-linux-riscv64-v0.18.5.4.tar.bz2
-ba2928962c101b609434bf8c1b43ad59ebe96c5525977284ca599d8bf0f02d10  monero-linux-x64-v0.18.5.4.tar.bz2
-c48e3db1c4d008cdfadb1192b3d39906ed06c29ec61b357c8f30ecc1b6111595  monero-linux-x86-v0.18.5.4.tar.bz2
-d457de7c8a1ad42e3232fdea6d9f9003be9652143fb8f719c1fc906aa6b4917b  monero-mac-armv8-v0.18.5.4.tar.bz2
-9fefa7f5f7ae60fbd8d0ad18842b76c56ed161eca4ffb4f8b5f4800e5033b146  monero-mac-x64-v0.18.5.4.tar.bz2
-1ccac3b476ba75bf6dfdfa848f6520a79b64cdf3457a160eaa0dad82d5a2a042  monero-win-x64-v0.18.5.4.zip
-2cefcdb1027104aa7400d4bef5b1c1d4dcdbd7ee29d7c0c1bdcba7a458930578  monero-win-x86-v0.18.5.4.zip
-3c5aabb6e8abcabb58169cf4ad60b11be23cd7384c051a40ed2b23490d842bab  monero-source-v0.18.5.4.tar.bz2
+88f589a5486c034513505cca10e5b26e6d0adda2d2d0f644d6668d1f0f54b59f  monero-android-armv7-v0.18.5.5.tar.bz2
+1fec684a4ac2aa8e14801daf53b3cd7b00689ef74e50a128417e2dd3b18b1fe9  monero-android-armv8-v0.18.5.5.tar.bz2
+5b4585059cd987500d84d1f1960979457dd4beec309b602526e3d146e22ef1ca  monero-freebsd-x64-v0.18.5.5.tar.bz2
+2094a84dea46f0787671ba58e48370a75d399b509a12b3b3ed4f53f7352b133f  monero-linux-armv7-v0.18.5.5.tar.bz2
+c306baca2b9d7aba723ce8091f88439cb521000b7c330704fff48cacb91da47b  monero-linux-armv8-v0.18.5.5.tar.bz2
+cf9721709278d81ad5147eeb3f3e02ef7153c79c9b4cee9575669bbe826d1325  monero-linux-riscv64-v0.18.5.5.tar.bz2
+143522112e46ff2a878e96986302da732fa51a34411e4a3a75e75c3775f82978  monero-linux-x64-v0.18.5.5.tar.bz2
+ff287c4c60f238085f9524f336f76915dc856cfb2a90ef10dabb8ee4b62b25ac  monero-linux-x86-v0.18.5.5.tar.bz2
+4a485d50ffe30bcf1db92e841c554b00ef2a1eec5b134eacec5281aff00bf16c  monero-mac-armv8-v0.18.5.5.tar.bz2
+95c08e1a994eb75a50607abf7b89f9ae1c4803b8decb45d62ef67fba406c3f4b  monero-mac-x64-v0.18.5.5.tar.bz2
+344c6569da2b899f0ba61b649e1539b0344f521cc8aa3d3fca43116659b2c986  monero-win-x64-v0.18.5.5.zip
+f8cd199f0e97a7e5d1b1531bb79c0984d6901f389a71668bc9537d2ec1f34403  monero-win-x86-v0.18.5.5.zip
+8f50ff05ec98187168c21d938beedf284a75e5bf12edd33b12e71e4eb4195fc4  monero-source-v0.18.5.5.tar.bz2
 #
 ## GUI
-4fa0808e63bb5ef2f936b5eede7c0f2552b5a92f877d23114d4c289b74cfaf19  monero-gui-install-win-x64-v0.18.5.4.exe
-44cd148993ebd4ca63d7a191244eef7e2a783225cbaa0e5edd475ca34abd5874  monero-gui-linux-x64-v0.18.5.4.tar.bz2
-d28c951bf84c71ad4d0ffa2ae5a72406b7f4f9b3c06dd5bbf007a0386a0c648c  monero-gui-mac-armv8-v0.18.5.4.dmg
-7fe280c14a6f8791245c8fdc75941d54eeb2c11c864b9e2df98395ce399a8435  monero-gui-mac-x64-v0.18.5.4.dmg
-0b5cbbe0a1fda5ec487a667cea62599114dca3609acaab436b64a38fa84d449c  monero-gui-win-x64-v0.18.5.4.zip
-4ae93a69c26a540fb4ff1f26d4d5e477f5167509310db91c1e49773f46de949e  monero-gui-source-v0.18.5.4.tar.bz2
+1b264788e8519d4f0816b33ab872f4671c3a8c7bf897a1de7356d82c9b58e366  monero-gui-install-win-x64-v0.18.5.5.exe
+b2fd59fae651cc55f89abbeb8b96aaea0813d48d049e9530b6db0097283ca0ba  monero-gui-linux-x64-v0.18.5.5.tar.bz2
+a11f5ad23d4d68f2abd94eff9a00e637dd3c43d23a87c6f96389f9f126e38393  monero-gui-mac-armv8-v0.18.5.5.dmg
+066b0816cb3164cd9c2bc9b196872cafda17c036c890144f9abdb00e8b166e0c  monero-gui-mac-x64-v0.18.5.5.dmg
+78a3242d5dd0f637545469fc5dbf1be7d33fb5a46bef0b3dde020f9ec0bb3ee4  monero-gui-win-x64-v0.18.5.5.zip
+f03136a4aefe18c386d097da6a9e4be558e600a081f6d788a8f9aa30422f489a  monero-gui-source-v0.18.5.5.tar.bz2
 #
 #
 # ~binaryFate
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEgaxZH+nEtlxYBq/D8K9NRioL35IFAmrRoO4ACgkQ8K9NRioL
-35JWhw//ZidbZH5aYAxQLe2VSb0xJbTWNlPDrSHyQdfaLgS+EQm+yphi86uja64T
-H359URzhsxh57jHlHmKB20I+iGS0xPUPOmGClYZ8EQxb+QYYBNuc2qtvfFAlkEVC
-oFF/6OOdx+m48UuW0wQ+ZP7HsAROTQ1jVmRHQl3dhVYYtkmNov8qyj1+LqZOclP4
-bCl1qjKpjm4XY1/7KBtJSjHQhIeSpFG4Wy5I00RyjXTAKYjYbjBR8MgcJUsQpISV
-4bTk2GMiLgTlC2u7clchLose4ihya6h6uH30m83MFv/Se+zxOeT7L6C3Vwxy0hiL
-IBpzS0op0AgbOju07S6NYjq6dymdaGFW9cGDeI1ffeK1Uf/gP2JcpVAkiGLgTYHa
-cCHGeYzDoOi1/erKx7WZE0BAAOq9qepL3CjWd7HpEnK4ovAUekjCsZJj7BNfIowt
-GY+sVseGrxObhg8rhYja+2MJzxHeKhE03n9PBY2yzx9LXT71ChEr9m6mbJbjDnXZ
-U2+Fpiv23FueHfaxH/77QFE7gFjxlCLEcQapJ+Q3KPkWflsyQRDv557+vsewcVep
-e1J3is9rmQKZXd1Kw20l0sJSzOY7gbMnVsKdGgTOdMWYNYbvpXCMoACkiuf9iq37
-/pIYxRg3wfsBbUoNbVFMyMk3qMIt7Nddy40xdUbV0y1LCuBNSYU=
-=3OkD
+iQIzBAEBCAAdFiEEgaxZH+nEtlxYBq/D8K9NRioL35IFAmsWkqEACgkQ8K9NRioL
+35LXpw//bU8fj+4GVzhvYueWMdFwi3f4Um8cXXT0psbpUFW2HJGRfa80/YChPPG2
+5DnFnhZAOsmuFgaIVPTSkGdJhFQzastFF0YBMPTp2g2vwfe2nUduA9drz3nd7G4c
+h0VpmCJsS+OHPyXjztdUpX2exFetgSNwD15RzTiF3f0kJEI6OOvwH0/bbui/scHc
+9lY1OI7YUt8/WIfEQLdXQ1ZfAtPiQ4jjTovKMZ3DJTZBLYmSCpKH/g9Ci358qqVW
+fmtPJ8C10WHdtFprb1fLNEo/TEDe2RzIZNhngknzoWk5K2EDxAPo9iizQkFh3SeX
+OhyU2amb49/f7ygcbmsXP3A/WYoBaC6bbF/rJzgXYJj1SCjiY6LACvFYnK5zEdtM
+fvtVQBy2LsvWmpstimLfQzK9BvEnd3wo+0MEikrVn3YKQvvg5aqMD6BhmOWvADNa
+ANUqXbdnz0sa9dSjcdudfPMTkbT6dFmYKFc3L/Ilo9TQD8LvXTyI+Zdx8JW+mNwy
+BaitC6nO6zAeZM5Us74jUFLk0ZyjHKlXZN+LawYUoVJjGuL8N9fOwTlllZO6PWbv
+YQYug9WFk9zgrVppPsJnOHbGiFmyptSlwYVZ2sjoVj/woHDivdl2MSZrqIlUlp08
+4xDSuaLYwruxRKKO4i80Jq66OGN/KB5OF3A0Pxa2elhdSP9j9c0=
+=qNcm
 -----END PGP SIGNATURE-----
