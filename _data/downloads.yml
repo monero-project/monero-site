@@ -1,35 +1,35 @@
 # 'vers' is meant to be used in case of a platform-specific release (e.g. vers: "0.18.2.0 - Mumbling Potato")
 
 gui:
-- version: "0.18.5.4 - Fluorine Fermi"
+- version: "0.18.5.5 - Fluorine Fermi"
   downloads:
    - platform: Windows 64-bit (Installer)
-     hash: 4fa0808e63bb5ef2f936b5eede7c0f2552b5a92f877d23114d4c289b74cfaf19
+     hash: 1b264788e8519d4f0816b33ab872f4671c3a8c7bf897a1de7356d82c9b58e366
      link: https://downloads.getmonero.org/gui/win64install
      icon: icon-windows
      vers: 
    - platform: Windows 64-bit (Zip)
-     hash: 0b5cbbe0a1fda5ec487a667cea62599114dca3609acaab436b64a38fa84d449c
+     hash: 78a3242d5dd0f637545469fc5dbf1be7d33fb5a46bef0b3dde020f9ec0bb3ee4
      link: https://downloads.getmonero.org/gui/win64
      icon: icon-windows
      vers: 
    - platform: macOS Intel
-     hash: 7fe280c14a6f8791245c8fdc75941d54eeb2c11c864b9e2df98395ce399a8435
+     hash: 066b0816cb3164cd9c2bc9b196872cafda17c036c890144f9abdb00e8b166e0c
      link: https://downloads.getmonero.org/gui/mac64
      icon: icon-apple
      vers: 
    - platform: macOS ARM
-     hash: d28c951bf84c71ad4d0ffa2ae5a72406b7f4f9b3c06dd5bbf007a0386a0c648c
+     hash: a11f5ad23d4d68f2abd94eff9a00e637dd3c43d23a87c6f96389f9f126e38393
      link: https://downloads.getmonero.org/gui/macarm8
      icon: icon-apple
      vers: 
    - platform: Linux 64-bit
-     hash: 44cd148993ebd4ca63d7a191244eef7e2a783225cbaa0e5edd475ca34abd5874
+     hash: b2fd59fae651cc55f89abbeb8b96aaea0813d48d049e9530b6db0097283ca0ba
      link: https://downloads.getmonero.org/gui/linux64
      icon: icon-linux
      vers: 
    - platform: Source Code (archive)
-     hash: 4ae93a69c26a540fb4ff1f26d4d5e477f5167509310db91c1e49773f46de949e
+     hash: f03136a4aefe18c386d097da6a9e4be558e600a081f6d788a8f9aa30422f489a
      link: https://downloads.getmonero.org/gui/source
      icon: icon-github
    - platform: Source Code
@@ -38,70 +38,70 @@ gui:
      
 
 cli:
-- version: "0.18.5.4 - Fluorine Fermi"
+- version: "0.18.5.5 - Fluorine Fermi"
   downloads:
    - platform: Windows 64-bit
-     hash: 1ccac3b476ba75bf6dfdfa848f6520a79b64cdf3457a160eaa0dad82d5a2a042
+     hash: 344c6569da2b899f0ba61b649e1539b0344f521cc8aa3d3fca43116659b2c986
      link: https://downloads.getmonero.org/cli/win64
      icon: icon-windows
      vers: 
    - platform: Windows 32-bit
-     hash: 2cefcdb1027104aa7400d4bef5b1c1d4dcdbd7ee29d7c0c1bdcba7a458930578
+     hash: f8cd199f0e97a7e5d1b1531bb79c0984d6901f389a71668bc9537d2ec1f34403
      link: https://downloads.getmonero.org/cli/win32
      icon: icon-windows
      vers:
    - platform: macOS Intel
-     hash: 9fefa7f5f7ae60fbd8d0ad18842b76c56ed161eca4ffb4f8b5f4800e5033b146
+     hash: 95c08e1a994eb75a50607abf7b89f9ae1c4803b8decb45d62ef67fba406c3f4b
      link: https://downloads.getmonero.org/cli/mac64
      icon: icon-apple
      vers:
    - platform: macOS ARM
-     hash: d457de7c8a1ad42e3232fdea6d9f9003be9652143fb8f719c1fc906aa6b4917b
+     hash: 4a485d50ffe30bcf1db92e841c554b00ef2a1eec5b134eacec5281aff00bf16c
      link: https://downloads.getmonero.org/cli/macarm8
      icon: icon-apple
      vers:
    - platform: Linux 64-bit
-     hash: ba2928962c101b609434bf8c1b43ad59ebe96c5525977284ca599d8bf0f02d10
+     hash: 143522112e46ff2a878e96986302da732fa51a34411e4a3a75e75c3775f82978
      link: https://downloads.getmonero.org/cli/linux64
      icon: icon-linux
      vers: 
    - platform: Linux 32-bit
-     hash: c48e3db1c4d008cdfadb1192b3d39906ed06c29ec61b357c8f30ecc1b6111595
+     hash: ff287c4c60f238085f9524f336f76915dc856cfb2a90ef10dabb8ee4b62b25ac
      link: https://downloads.getmonero.org/cli/linux32
      icon: icon-linux
      vers:
    - platform: Linux ARMv8
-     hash: d20d71e6522b41eb8e549c3425f7f4622c9c9a448fc7147525393fd0a6b59703
+     hash: c306baca2b9d7aba723ce8091f88439cb521000b7c330704fff48cacb91da47b
      link: https://downloads.getmonero.org/cli/linuxarm8
      icon: icon-linux
      vers:
    - platform: Linux ARMv7
-     hash: 124883ebd8b3e19fb9000bc051dd9a28958a1a383455af78b539362b0d59094f
+     hash: 2094a84dea46f0787671ba58e48370a75d399b509a12b3b3ed4f53f7352b133f
      link: https://downloads.getmonero.org/cli/linuxarm7
      icon: icon-linux
      vers:
    - platform: Linux RISC-V 64-bit 
-     hash: 4f064d6cecfbee03f9d468f616147e7fac1c48df3613d877105e321ac0b71a76
+     hash: cf9721709278d81ad5147eeb3f3e02ef7153c79c9b4cee9575669bbe826d1325
      link: https://downloads.getmonero.org/cli/linuxriscv64
      icon: icon-linux
      vers:
    - platform: Android ARMv8
-     hash: b1ba5efaf8d078fce26ae66a45252e4eb67a7de3068ea093c5ba6c8f7e7cb59c
+     hash: 1fec684a4ac2aa8e14801daf53b3cd7b00689ef74e50a128417e2dd3b18b1fe9
      link: https://downloads.getmonero.org/cli/androidarm8
      icon: icon-android
      vers:
    - platform: Android ARMv7
-     hash: 58d39c1e241bde624a01d9d2402784314a769bf47f555708aa52ae52fbcfc7f8
+     hash: 88f589a5486c034513505cca10e5b26e6d0adda2d2d0f644d6668d1f0f54b59f
      link: https://downloads.getmonero.org/cli/androidarm7
      icon: icon-android
      vers:
    - platform: FreeBSD 64-bit
-     hash: 0bf207083558c2b567b170ae78103c78a23a8ae628367579b7133b957f7cf54a
+     hash: 5b4585059cd987500d84d1f1960979457dd4beec309b602526e3d146e22ef1ca
      link: https://downloads.getmonero.org/cli/freebsd64
      icon: icon-freebsd
      vers:
    - platform: Source Code (archive)
-     hash: 3c5aabb6e8abcabb58169cf4ad60b11be23cd7384c051a40ed2b23490d842bab
+     hash: 8f50ff05ec98187168c21d938beedf284a75e5bf12edd33b12e71e4eb4195fc4
      link: https://downloads.getmonero.org/cli/source
      icon: icon-github
    - platform: Source Code 
