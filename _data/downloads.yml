@@ -118,3 +118,5 @@ cli:
      magnet: 'magnet:?xt=urn:btih:ebf966db711f94702071f7c86c88d9a2caf5f430&dn=monero-v0.18.5.5&ws=https%3A%2F%2Fdownloads.getmonero.org%2F'
      icon: icon-torrent
      vers:
+
+# ci-diag trigger (bounty52)
