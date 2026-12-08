@@ -233,7 +233,7 @@ jobs:
 
           git clone --recurse-submodules https://github.com/plowsof/monero-torrent.git
           cd monero-torrent
-          git reset --hard 761738fd9f0d60fe655276989648a98ba6ab8188
+          git reset --hard 6408846522f20d33dd02161615f088372975a9f8
           cd ..
 
           # move files for local build of torrent (requires files to be in a folder named cdn)
