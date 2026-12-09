@@ -50,6 +50,7 @@ meta_descr: meta_descr.tools
                         <p><a href="https://getblock.io">GetBlock - {% t tools.getblockio %}</a></p>
                         <p><a href="https://monero.fail/">Monero.fail - {% t tools.monerofail %}</a></p>
                         <p><a href="https://txcity.io/v/xmr">TxStreet - {% t tools.txstreet %}</a></p>
+                        <p><a href="https://monerometrics.net/">monerometrics - Reorgs, orphan blocks and pool concentration</a></p>
                     </div>
                 </div>
             </div>
