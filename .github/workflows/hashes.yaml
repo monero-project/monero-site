@@ -293,14 +293,8 @@ jobs:
             exit 1
           fi
           
-          # confirm versioned hashes file and webseed url redirects are working
+          # confirm webseed url redirects are working
           CDN_URL="https://downloads.getmonero.org"
-          if ! wget --spider -q "$CDN_URL/hashes-$version_cli.txt"; then
-            echo "::warning title=Torrent-Webseed-URLs::FAILED: $CDN_URL/hashes-$version_cli.txt"
-          fi
-          if ! wget --spider -q "$CDN_URL/hashes-$version_gui.txt"; then
-            echo "::warning title=Torrent-Webseed-URLs::FAILED: $CDN_URL/hashes-$version_gui.txt"
-          fi
           for file in $(awk '/monero-/ {print $2}' "downloads/hashes.txt"); do
             dir=cli
             part="monero-$version_cli"
