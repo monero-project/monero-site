@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: Install dependencies
         run: |
+          sudo apt-get update
           sudo apt-get install -y --no-install-recommends curl gpg jq python3-pip zbar-tools
           sudo pip3 install yq
       - name: Verify hashes.txt + contributing.yml + wallet-generator signature
