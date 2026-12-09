@@ -119,6 +119,4 @@ cli:
      icon: icon-torrent
      vers:
 
-# ci-diag trigger (bounty52)
-
-# ci-diag2 trigger test (bounty52)
+# ci: apt-get update fix test (bounty52)

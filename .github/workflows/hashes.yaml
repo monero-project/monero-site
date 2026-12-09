@@ -226,6 +226,7 @@ jobs:
           diff -r yours/monero-gui-source-$version_gui from_website/monero-gui-source-$version_gui
       - name: Verify torrent + magnet links + webseed
         run: |
+          sudo apt-get update
           sudo apt-get install -y --no-install-recommends transmission-cli
 
           version_gui=$(awk '/monero-gui-source-v/ {print $2}' downloads/hashes.txt | awk -F".tar.bz2" '{print $1}' | awk -F"-" '{print $4}')
