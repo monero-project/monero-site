@@ -35,6 +35,12 @@ gui:
    - platform: Source Code
      link: https://github.com/monero-project/monero-gui
      icon: icon-github
+   - platform: Torrent
+     link: https://downloads.getmonero.org/gui/torrent
+     magnet: 'magnet:?xt=urn:btih:85ec0c10eaa333f65c263194bea037708e8c082d&dn=monero-gui-v0.18.5.5&ws=https%3A%2F%2Fdownloads.getmonero.org%2F'
+     icon: icon-torrent
+     vers:
+
      
 
 cli:
@@ -107,3 +113,8 @@ cli:
    - platform: Source Code 
      link: https://github.com/monero-project/monero
      icon: icon-github
+   - platform: Torrent
+     link: https://downloads.getmonero.org/cli/torrent
+     magnet: 'magnet:?xt=urn:btih:ebf966db711f94702071f7c86c88d9a2caf5f430&dn=monero-v0.18.5.5&ws=https%3A%2F%2Fdownloads.getmonero.org%2F'
+     icon: icon-torrent
+     vers:
