@@ -242,7 +242,7 @@ downloads:
   merchantpage: Merchant page
   merchantpage1: Receive XMR for your business, easily
   hwcompatible: Compatible with hardware wallets
-  hwcompatible1: such Trezor and Ledger
+  hwcompatible1: such as Trezor and Ledger
   fiatconv: in-app fiat conversion
   fiatconv1: No longer a need to check the value of your XMR online
   pruning: Blockchain pruning
